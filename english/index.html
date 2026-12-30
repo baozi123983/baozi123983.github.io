@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#2f6f62" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="宝宝英语随口说：0–3岁日常英语短句，给家长随口用。数据只保存在这台设备上。" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="随口说" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="./favicon.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>宝宝英语随口说</title>
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header class="top">
+        <div class="top-row">
+          <button type="button" class="back-btn" id="backBtn" hidden aria-label="返回">返回</button>
+          <div class="brand">
+            <h1 id="pageTitle">宝宝英语随口说</h1>
+            <p class="brand-sub" id="pageSub">日常片刻，随口说一句</p>
+          </div>
+          <button type="button" class="rate-btn" id="rateBtn" aria-pressed="false">慢速</button>
+        </div>
+        <label class="search-wrap" id="searchWrap">
+          <span class="sr-only">搜索</span>
+          <input
+            id="searchInput"
+            type="search"
+            enterkeyhint="search"
+            autocomplete="off"
+            autocorrect="off"
+            spellcheck="false"
+            placeholder="搜场景或短句，如 打嗝、小狗、下雨"
+          />
+        </label>
+        <div class="age-seg" id="ageSeg" role="tablist" aria-label="年龄">
+          <button type="button" role="tab" data-age="all" aria-selected="true">全部</button>
+          <button type="button" role="tab" data-age="0-1" aria-selected="false">0–1岁</button>
+          <button type="button" role="tab" data-age="1-2" aria-selected="false">1–2岁</button>
+          <button type="button" role="tab" data-age="2-3" aria-selected="false">2–3岁</button>
+        </div>
+        <p class="tip" id="tipBar">
+          <span>不用追求完美发音，开心地重复说就好。</span>
+          <button type="button" class="tip-close" id="tipClose" aria-label="关闭提示">知道了</button>
+        </p>
+      </header>
+
+      <main class="main" id="main"></main>
+
+      <nav class="tabbar" aria-label="主要导航">
+        <button type="button" class="tab is-on" data-tab="scenes" id="tabScenes">场景</button>
+        <button type="button" class="tab" data-tab="favs" id="tabFavs">常用</button>
+      </nav>
+    </div>
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
